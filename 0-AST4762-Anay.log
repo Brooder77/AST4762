@@ -1,0 +1,103 @@
+Anay Amalean
+Log for AST 4762, Fall 2025
+*****IN: Wed Aug 20 3:30:07 EST 2025
+Opened TextEdit, started this log, saved as:
+C:\Users\amale\OneDrive\AST4762\HW\HW_0_Anay
+
+
+What astronomy classes have you taken?
+
+I have taken the introduction class for astronomy, Galaxies and Cosmology, Stellar Astrophysics, and Observational Astrophysics
+
+Are you generally comfortable with calculus and physics?
+
+I'd say I need to feel more comfortable than I do now personally, but generally yes.
+
+Have you ever programmed a computer?
+
+Yes
+
+In what language(s)?
+
+Python
+
+Have you taken a programming class, and if so which?
+
+Yes, I have taken COP2500
+
+Have you taken statistics or probability?
+
+I have not
+
+Will you be attending the DPS conference this year, or will you be away otherwise?
+
+No
+
+Why are you taking this course?
+
+It is a requirement for the Astronomy track but also data analysis is generally an important practice in astronomy, so it will be useful and I am eager to learn more as well.
+
+Are there particular topics you hope to learn?
+
+Practicing how to extract data from a sheet and using new ways to analyze and present it.
+
+If you have programmed outside of a course before, please briefly describe:
+
+I have taken a few tutorials where I've gone along with someone and done backend and frontend for a website, making a game in unity, and a few other simple projects which I have stored in PyCharm.
+
+If you have worked with scientific data before, briefly describe your experience:
+
+I was supposed to collect data from a telescope in north Carolina and work with a professor on x-ray binary stars, but it did not end up panning out.
+
+Please describe any projects in astronomy, including involvement in amateur groups,
+owning a telescope, research, etc.:
+
+I was president of the astronomy club in my highschool. I planned meetings in which we learned about space, and a meeting where we took a telescope out to a small field and observed Jupiter and Saturn. I currently own a mini telescope, and have looked at the moon a few times throughout the year with it.
+
+
+3. (5 points) Explain how you will do the following steps in your log:
+- make a folder hw0_<yourname>/.
+- copy your log file in your hw0_<yourname>/ folder.
+- zip the hw0_<yourname>/ folder.
+- submit the zip file to Webcourses.
+Then, close your log entry as instructed above (with “*****OUT: ” and the date).
+Copy your log file in your hw0_<yourname>/ folder. Zip the hw0_<yourname>/
+folder.
+
+I go to my AST folder, open my HW folder, and then hit new in the top left corner and create the HW0 folder with the appropriate name. In this case today, I then put the txt file in notepad that I've been working on in the folder. I then hit Compress to zip, and then I go to webcourses and put that file into the assignment page and submit.
+
+*****OUT: Wed Aug 20 3:45 EST 2025
+
+*****IN: Mon Aug 25 1:13:00 EST 2025
+
+So far, I have downloaded git desktop, taken a screenshot, opened jupyter from my command prompt, taken a screenshot, shown my python version installed on command prompt and taken a screenshot. The version of python I have is 3.12.7
+
+ Explain how you will do the following steps in your log:
+- copy your log file in your hw1_<yourname>/ folder.
+- zip the hw1_<yourname>/ folder.
+- submit the zip file to Webcourses.
+Then, close your log entry (with “*****OUT: ” and the date). Copy your log file in
+your hw1_<yourname>/ folder. Zip the hw1_<yourname>/ folder and submit to
+Webcourses.
+
+
+For the Log file, I simply dragged and dropped it into the new folder I created, and it made a new copy for me.I zip the file by clicking on the 3 dots at the top of the screen and then clicking compress to zip. 
+
+
+*****OUT: Mon Aug 25 2:29:00 EST 2025
+
+*****IN: Wed Sept 3 11:45:00 EST 2025
+
+For making homework 2 in my AST folder, I opened powershell, and used cd and then the place in which the AST folder I was. After opening it, I used mkdir to make directory, and typed .\AST4762\HW\HW2_Anay, to make the folder.
+
+*****OUT: Wed Sept 3 2:26:00 EST 2025
+
+*****IN: Sun Sept 8 12:06:00 EST 2025
+
+To log into Stokes, I opened MobaX and clicked on one of the stokes.ist.ucf.edu sessions I had open already. 
+
+I then opened the AST4762 file with cd, and checked the HW2 copy was there. I had put the HW2 copy by typing scp and then dragging and dropping into stokes to get the PATH required for it to recognize it.
+
+I then ran it after much debugging, this was with the line "python3 HW2_Anay.py", and it ran.
+
+
